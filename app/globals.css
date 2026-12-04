@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #fff4d6;
+    background-image:
+      radial-gradient(circle at 10% 10%, rgba(255, 95, 162, 0.25) 0, transparent 35%),
+      radial-gradient(circle at 90% 20%, rgba(91, 140, 255, 0.25) 0, transparent 35%),
+      radial-gradient(circle at 50% 100%, rgba(59, 206, 172, 0.25) 0, transparent 40%),
+      radial-gradient(rgba(30, 27, 75, 0.08) 2px, transparent 2px);
+    background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+    background-attachment: fixed;
+  }
+}
